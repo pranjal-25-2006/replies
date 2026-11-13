@@ -50,3 +50,13 @@ Read a skill's README before installing it: skills can run commands on your comp
 **Open the folder:** https://github.com/pranjal-25-2006/replies/tree/main/marketing-skills (read its README first)
 
 Zips: copywriting, offers, lead-magnets, pricing, social, customer-research. They come from https://github.com/coreyhaines31/marketingskills (MIT license, by Corey Haines). Upload each zip in Claude under Customize > Skills.
+
+---
+
+## Sell This Automation, EP 01: Google Review Robot
+
+**Open it:** https://github.com/pranjal-25-2006/replies/tree/main/sell-this-automation/ep01-google-review-robot
+
+- `GUIDE.md`: 10-minute setup, Claude prompts, message templates, pricing sheet (India and foreign)
+- `review_requester.gs`: the Google Apps Script (free to run on Google Sheets)
+- `test_review_requester.js`: tests (run with `node test_review_requester.js`)
